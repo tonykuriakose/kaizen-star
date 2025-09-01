@@ -10,7 +10,7 @@
 
 ## Installation
 
-git clone 
+git clone https://github.com/tonykuriakose/kaizen-star
 cd kaizen-star
 npm install
 npm start
